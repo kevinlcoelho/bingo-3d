@@ -2,7 +2,7 @@
 
 Bingo de 75 bolas no navegador, com globo giratório em 3D para sortear os números na hora do jogo.
 
-**Jogar agora:** LINK_DO_SITE
+**Jogar agora:** https://kronobingo.vercel.app
 
 ![Bingo 3D com alguns números já sorteados](docs/bingo.png)
 
